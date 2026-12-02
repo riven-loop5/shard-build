@@ -1,0 +1,2 @@
+-- shard-build — minimal Lua helper module
+-- Author: @riven-loop5
